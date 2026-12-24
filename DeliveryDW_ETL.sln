@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.38010.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "DeliveryDW_ETL", "DeliveryDW_ETL\DeliveryDW_ETL.dtproj", "{A870AE4E-7C78-0F82-8738-562B781405DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A870AE4E-7C78-0F82-8738-562B781405DB}.Development|Default.ActiveCfg = Development
+		{A870AE4E-7C78-0F82-8738-562B781405DB}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9AFB940C-36AB-48C8-BB3F-F6F9B78AB2D9}
+	EndGlobalSection
+EndGlobal
