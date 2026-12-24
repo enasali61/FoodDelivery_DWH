@@ -6,7 +6,7 @@ An end-to-end Medallion data warehouse built with **SQL Server, SSIS and Power B
 
 This project turns a raw CSV of food delivery orders into a star schema that can answer business questions: how much revenue comes in, how long deliveries take, how often orders are cancelled, and how sales differ by item, city and payment method.
 
-![Dashboard home page](images/03-dashboard-home.png)
+![Dashboard home page](project%20pictures/3.png)
 
 The home page shows the four headline figures, links the two analysis areas and summarizes the data's path from CSV to dashboard.
 
@@ -38,7 +38,7 @@ flowchart LR
 
 ### Step 1: Control flow
 
-![SSIS control flow](images/01-ssis-control-flow.png)
+![SSIS control flow](project%20pictures/1.png)
 
 The package runs its tasks in order, each starting only after the previous one succeeds:
 
@@ -49,7 +49,7 @@ The package runs its tasks in order, each starting only after the previous one s
 
 ### Step 2: Fact table load
 
-![SSIS data flow](images/02-ssis-data-flow.png)
+![SSIS data flow](project%20pictures/2.png)
 
 - **OLE DB Source** reads the 100,000 staged orders.
 - **Derived Column** builds the date key.
@@ -60,7 +60,7 @@ The package runs its tasks in order, each starting only after the previous one s
 
 ### Operations and logistics
 
-![Operations page](images/04-dashboard-operations.png)
+![Operations page](project%20pictures/4.png)
 
 This page is about delivery performance. It can be filtered by date and traffic level.
 
@@ -71,7 +71,7 @@ This page is about delivery performance. It can be filtered by date and traffic 
 
 ### Sales and market insights
 
-![Sales page](images/05-dashboard-sales.png)
+![Sales page](project%20pictures/5.png)
 
 This page is about revenue. It can be filtered by item, payment method and city.
 
@@ -87,7 +87,7 @@ This page is about revenue. It can be filtered by item, payment method and city.
 |---|---|
 | `DeliveryDW_ETL/` | SSIS project |
 | `DeliveryDW_ETL.sln` | Visual Studio solution |
-| `images/` | Screenshots used in this README |
+| `project pictures/` | Screenshots used in this README |
 
 ## How to run
 
